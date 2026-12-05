@@ -2,6 +2,8 @@
 
 A static website for [StoryBoard](https://github.com/jweaver11/story-board). It has no build step or runtime dependencies.
 
+The hero and gallery screenshots load directly from the app repository's `main` branch. Changes to existing images there may appear here after caches refresh; adding or renaming screenshots also requires updating `index.html`. The site icon remains local.
+
 ## Local preview
 
 Serve this directory with any static web server, for example:
